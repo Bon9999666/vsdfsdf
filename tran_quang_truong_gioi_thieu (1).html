@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang web giới thiệu bản thân, lớp 12A7 và trường THPT Từ Sơn.">
+  <title>Trần Quang Trường | Giới thiệu bản thân</title>
+  <style>
+    :root {
+      --navy: #10213d;
+      --blue: #2563eb;
+      --sky: #eaf3ff;
+      --ink: #24324a;
+      --muted: #63718a;
+      --white: #ffffff;
+      --line: #e6edf7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: #f7faff;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: 1120px; margin: auto; padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { font-weight: 800; color: var(--navy); letter-spacing: .2px; }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; color: var(--muted); font-size: .94rem; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero {
+      overflow: hidden; position: relative;
+      background: radial-gradient(circle at 85% 20%, #4f91ff 0, transparent 27%),
+                  linear-gradient(125deg, #10213d, #174b91 65%, #2878d4);
+      color: white;
+    }
+    .hero-inner {
+      max-width: 1120px; margin: auto; padding: 92px 24px 100px;
+      display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: 54px;
+    }
+    .eyebrow {
+      display: inline-block; padding: 7px 13px; border: 1px solid rgba(255,255,255,.35);
+      border-radius: 999px; background: rgba(255,255,255,.1); font-size: .86rem;
+    }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.8rem); line-height: 1.08; margin: 20px 0 16px; letter-spacing: -1.8px; }
+    .hero p { max-width: 620px; color: #e1edff; font-size: 1.1rem; margin: 0 0 28px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 11px 19px; border-radius: 12px; font-weight: 700;
+      background: white; color: var(--navy); transition: transform .2s, box-shadow .2s;
+    }
+    .btn.secondary { color: white; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35); }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px #071a3833; }
+    .profile-card {
+      justify-self: center; width: min(100%, 285px); aspect-ratio: 4/5;
+      border: 1px solid rgba(255,255,255,.35); border-radius: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,.22), rgba(255,255,255,.06));
+      box-shadow: 0 25px 65px #071a384d; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; text-align: center; padding: 24px;
+    }
+    .avatar {
+      width: 132px; height: 132px; border-radius: 50%; display: grid; place-items: center;
+      background: #fff; color: var(--blue); font-size: 3rem; font-weight: 800;
+      border: 7px solid rgba(255,255,255,.25); margin-bottom: 18px;
+    }
+    .profile-card strong { font-size: 1.18rem; }
+    .profile-card span { color: #dceaff; font-size: .92rem; }
+    main { max-width: 1120px; margin: auto; padding: 68px 24px; }
+    section { scroll-margin-top: 90px; margin-bottom: 72px; }
+    .section-kicker { color: var(--blue); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.6px; }
+    h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin: 8px 0 14px; }
+    .lead { color: var(--muted); max-width: 720px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 28px; }
+    .card {
+      background: white; border: 1px solid var(--line); border-radius: 20px;
+      padding: 25px; box-shadow: 0 12px 35px rgba(29,65,115,.05);
+    }
+    .card h3 { color: var(--navy); margin: 0 0 9px; font-size: 1.15rem; }
+    .card p { color: var(--muted); margin: 0; }
+    .icon {
+      width: 44px; height: 44px; display: grid; place-items: center; border-radius: 13px;
+      background: var(--sky); font-size: 1.35rem; margin-bottom: 15px;
+    }
+    .school {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: stretch;
+    }
+    .school-panel {
+      border-radius: 24px; padding: 30px; color: white;
+      background: linear-gradient(145deg, #163b70, #2878d4);
+    }
+    .school-panel h3 { font-size: 1.6rem; margin: 8px 0; }
+    .school-panel p { color: #dfebff; margin: 0; }
+    .facts { display: grid; gap: 14px; }
+    .fact { display: flex; gap: 14px; align-items: flex-start; padding: 17px; background: white; border: 1px solid var(--line); border-radius: 16px; }
+    .fact b { display: block; color: var(--navy); }
+    .fact small { color: var(--muted); }
+    .quote {
+      border-left: 4px solid var(--blue); padding: 20px 24px; background: var(--sky);
+      border-radius: 0 16px 16px 0; color: #24436f; font-size: 1.08rem;
+    }
+    .contact {
+      text-align: center; border-radius: 26px; padding: 42px 24px;
+      background: #eaf3ff; border: 1px solid #d8e8ff;
+    }
+    .contact p { color: var(--muted); margin: 0 auto 20px; max-width: 620px; }
+    footer { text-align: center; padding: 25px 20px; color: #8290a5; border-top: 1px solid var(--line); font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero-inner, .about-grid, .school { grid-template-columns: 1fr; }
+      .hero-inner { padding-top: 65px; text-align: center; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .actions { justify-content: center; }
+      .profile-card { width: 230px; aspect-ratio: 1/1; }
+      .avatar { width: 100px; height: 100px; font-size: 2.4rem; }
+      .nav { align-items: flex-start; flex-direction: column; gap: 8px; }
+      .navlinks { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a class="brand" href="#home">TRƯỜNG • 12A7</a>
+      <div class="navlinks">
+        <a href="#about">Bản thân</a>
+        <a href="#class">Lớp học</a>
+        <a href="#school">Nhà trường</a>
+        <a href="#goals">Mục tiêu</a>
+      </div>
+    </nav>
+  </header>
+
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Chào mừng bạn đến với trang cá nhân của tôi</span>
+        <h1>Xin chào!<br>Tôi là Trần Quang Trường</h1>
+        <p>Học sinh lớp 12A7 – Trường THPT Từ Sơn. Đây là góc nhỏ để tôi chia sẻ đôi nét về bản thân, tập thể lớp và mái trường thân yêu.</p>
+        <div class="actions">
+          <a class="btn" href="#about">Khám phá thêm</a>
+          <a class="btn secondary" href="#school">Về ngôi trường</a>
+        </div>
+      </div>
+      <div class="profile-card" aria-label="Thẻ giới thiệu cá nhân">
+        <div class="avatar">TQT</div>
+        <strong>Trần Quang Trường</strong>
+        <span>Học sinh • Lớp 12A7</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <span class="section-kicker">01 / Giới thiệu</span>
+      <h2>Một chút về bản thân</h2>
+      <p class="lead">Tôi luôn mong muốn học hỏi những điều mới, hoàn thiện bản thân từng ngày và lưu giữ những kỉ niệm đẹp trong quãng đời học sinh.</p>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon">👋</div>
+          <h3>Lời chào</h3>
+          <p>Xin chào mọi người! Tôi là Trần Quang Trường. Rất vui khi bạn ghé thăm trang web giới thiệu của tôi.</p>
+        </article>
+        <article class="card">
+          <div class="icon">📚</div>
+          <h3>Học tập và trải nghiệm</h3>
+          <p>Tôi trân trọng cơ hội được học tập, khám phá kiến thức và tham gia các hoạt động cùng thầy cô, bạn bè.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="class">
+      <span class="section-kicker">02 / Tập thể</span>
+      <h2>Lớp 12A7 – Thanh xuân cùng nhau</h2>
+      <p class="lead">Lớp học không chỉ là nơi tiếp thu kiến thức mà còn là nơi có tình bạn, sự sẻ chia và những kỉ niệm đáng nhớ.</p>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon">🤝</div>
+          <h3>Đoàn kết</h3>
+          <p>Mỗi thành viên là một màu sắc riêng, cùng góp phần tạo nên tập thể lớp năng động và thân thiện.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🌱</div>
+          <h3>Cùng tiến bộ</h3>
+          <p>Cùng động viên, giúp đỡ nhau trong học tập và các hoạt động để mỗi ngày đến trường đều có ý nghĩa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="school">
+      <span class="section-kicker">03 / Mái trường</span>
+      <h2>Trường THPT Từ Sơn</h2>
+      <div class="school" style="margin-top:26px">
+        <div class="school-panel">
+          <div style="font-size:2rem">🏫</div>
+          <h3>Trường THPT Từ Sơn</h3>
+          <p>Mái trường thân thương, nơi tôi học tập, rèn luyện, trưởng thành và tạo nên những kỉ niệm đẹp bên thầy cô, bạn bè.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><span>🎓</span><div><b>Môi trường học tập</b><small>Nơi nuôi dưỡng tri thức, ước mơ và tinh thần ham học hỏi.</small></div></div>
+          <div class="fact"><span>💙</span><div><b>Thầy cô và bạn bè</b><small>Những người đồng hành, truyền cảm hứng và sẻ chia trong hành trình học sinh.</small></div></div>
+          <div class="fact"><span>✨</span><div><b>Kỉ niệm tuổi học trò</b><small>Mỗi ngày đến trường là một phần đáng quý của thanh xuân.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <span class="section-kicker">04 / Hướng tới tương lai</span>
+      <h2>Ước mơ và mục tiêu</h2>
+      <div class="quote">“Mỗi ngày cố gắng thêm một chút, tương lai sẽ có thêm nhiều cơ hội.”</div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon">🎯</div>
+          <h3>Mục tiêu trước mắt</h3>
+          <p>Chăm chỉ học tập, chủ động ôn luyện và nỗ lực đạt kết quả tốt trong năm học lớp 12.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🚀</div>
+          <h3>Hành trình phía trước</h3>
+          <p>Không ngừng khám phá năng lực của bản thân, theo đuổi ước mơ và trở thành người có ích cho gia đình, xã hội.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact">
+      <span class="section-kicker">Cảm ơn bạn</span>
+      <h2>Cảm ơn đã ghé thăm!</h2>
+      <p>Hy vọng bạn đã hiểu thêm đôi nét về tôi, lớp 12A7 và Trường THPT Từ Sơn. Chúc bạn luôn học tập tốt, tự tin và theo đuổi những điều mình yêu thích.</p>
+      <a class="btn" href="#home">Trở về đầu trang ↑</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Trần Quang Trường • Lớp 12A7 • Trường THPT Từ Sơn</footer>
+</body>
+</html>
