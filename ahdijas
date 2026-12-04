@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giới thiệu bản thân - Học sinh THPT</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-sky-50 to-indigo-50 text-slate-800 antialiased">
+  <main class="mx-auto max-w-2xl px-4 py-8 sm:py-12">
+    <!-- Thanh công cụ nhỏ phía trên -->
+    <div class="mb-4 flex items-center justify-between gap-2">
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-white/80 px-3 py-1 text-xs font-medium text-indigo-700 shadow-sm ring-1 ring-indigo-100">
+        <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+        Hồ sơ học sinh THPT (Mẫu)
+      </span>
+      <button
+        id="openEditBtn"
+        type="button"
+        class="inline-flex items-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm ring-1 ring-slate-200 transition hover:bg-slate-50 hover:text-indigo-600"
+      >
+        <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+        </svg>
+        Chỉnh sửa thông tin
+      </button>
+    </div>
+
+    <!-- Thẻ giới thiệu chính -->
+    <section class="overflow-hidden rounded-2xl bg-white shadow-lg shadow-slate-200/70 ring-1 ring-slate-100">
+      <!-- Banner đầu trang -->
+      <div class="h-24 bg-gradient-to-r from-indigo-600 via-sky-500 to-cyan-500 sm:h-28"></div>
+
+      <div class="px-6 pb-7 sm:px-8">
+        <!-- Avatar trung tính + Tên -->
+        <div class="-mt-12 mb-5 flex flex-col gap-4 sm:-mt-14 sm:flex-row sm:items-end sm:justify-between">
+          <div class="flex items-end gap-4">
+            <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5 shadow-md ring-1 ring-slate-100 sm:h-28 sm:w-28">
+              <div class="flex h-full w-full items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
+                <svg class="h-12 w-12 sm:h-14 sm:w-14" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                </svg>
+              </div>
+            </div>
+            <div class="pb-1">
+              <h1 id="displayName" class="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                [Họ và tên học sinh]
+              </h1>
+              <p id="displayClassSchool" class="mt-0.5 text-sm font-medium text-indigo-600">
+                Lớp [11A1] · Trường THPT [Tên trường]
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Giới thiệu ngắn -->
+        <div class="mb-6 rounded-xl bg-slate-50 p-4 ring-1 ring-slate-100">
+          <h2 class="mb-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
+            Đôi nét về bản thân
+          </h2>
+          <p id="displayBio" class="text-sm leading-relaxed text-slate-700">
+            Mình là học sinh THPT năng động, yêu thích công nghệ và các hoạt động ngoại khóa. Mình luôn cố gắng cân bằng giữa việc học trên lớp và rèn luyện kỹ năng mềm để chuẩn bị cho hành trình đại học sắp tới.
+          </p>
+        </div>
+
+        <!-- 2 cột thông tin ngắn gọn -->
+        <div class="mb-6 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl border border-slate-100 bg-white p-4">
+            <h2 class="mb-2.5 flex items-center gap-2 text-sm font-semibold text-slate-900">
+              <span class="flex h-6 w-6 items-center justify-center rounded-md bg-sky-50 text-sky-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                </svg>
+              </span>
+              Môn học yêu thích
+            </h2>
+            <div id="displaySubjects" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div class="rounded-xl border border-slate-100 bg-white p-4">
+            <h2 class="mb-2.5 flex items-center gap-2 text-sm font-semibold text-slate-900">
+              <span class="flex h-6 w-6 items-center justify-center rounded-md bg-amber-50 text-amber-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+                </svg>
+              </span>
+              Sở thích
+            </h2>
+            <div id="displayHobbies" class="flex flex-wrap gap-2"></div>
+          </div>
+        </div>
+
+        <!-- Mục tiêu -->
+        <div class="mb-6 rounded-xl border border-indigo-100 bg-indigo-50/60 p-4">
+          <h2 class="mb-1 text-xs font-semibold uppercase tracking-wider text-indigo-700">
+            Mục tiêu sắp tới
+          </h2>
+          <p id="displayGoal" class="text-sm font-medium text-slate-800">
+            Đạt kết quả tốt trong kỳ thi THPT Quốc gia và trúng tuyển ngành Công nghệ thông tin.
+          </p>
+        </div>
+
+        <!-- Liên hệ nhanh -->
+        <div class="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-5">
+          <div class="text-sm text-slate-600">
+            <span class="font-medium text-slate-800">Email:</span>
+            <span id="displayEmail">hocsinh@example.com</span>
+          </div>
+          <button
+            id="copyEmailBtn"
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-indigo-700 active:scale-[0.99]"
+          >
+            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            Sao chép Email
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal chỉnh sửa thông tin -->
+  <div id="editModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 p-4 backdrop-blur-xs">
+    <div class="max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl bg-white p-6 shadow-xl">
+      <div class="mb-4 flex items-center justify-between">
+        <h3 class="text-lg font-bold text-slate-900">Chỉnh sửa thông tin của bạn</h3>
+        <button id="closeModalBtn" type="button" class="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600" aria-label="Đóng">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="profileForm" class="space-y-3.5">
+        <div>
+          <label for="inputName" class="mb-1 block text-xs font-semibold text-slate-700">Họ và tên</label>
+          <input id="inputName" type="text" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" required />
+        </div>
+        <div>
+          <label for="inputClassSchool" class="mb-1 block text-xs font-semibold text-slate-700">Lớp &amp; Trường</label>
+          <input id="inputClassSchool" type="text" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" required />
+        </div>
+        <div>
+          <label for="inputBio" class="mb-1 block text-xs font-semibold text-slate-700">Giới thiệu ngắn</label>
+          <textarea id="inputBio" rows="3" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" required></textarea>
+        </div>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div>
+            <label for="inputSubjects" class="mb-1 block text-xs font-semibold text-slate-700">Môn yêu thích (cách nhau dấu phẩy)</label>
+            <input id="inputSubjects" type="text" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+          </div>
+          <div>
+            <label for="inputHobbies" class="mb-1 block text-xs font-semibold text-slate-700">Sở thích (cách nhau dấu phẩy)</label>
+            <input id="inputHobbies" type="text" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+          </div>
+        </div>
+        <div>
+          <label for="inputGoal" class="mb-1 block text-xs font-semibold text-slate-700">Mục tiêu sắp tới</label>
+          <input id="inputGoal" type="text" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+        </div>
+        <div>
+          <label for="inputEmail" class="mb-1 block text-xs font-semibold text-slate-700">Email liên hệ</label>
+          <input id="inputEmail" type="email" class="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-100" />
+        </div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button id="cancelModalBtn" type="button" class="rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50">
+            Hủy
+          </button>
+          <button type="submit" class="rounded-lg bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-700">
+            Lưu thay đổi
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Thông báo Toast -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 rounded-full bg-slate-900 px-4 py-2 text-xs font-medium text-white opacity-0 shadow-lg transition-all duration-200">
+    Đã sao chép!
+  </div>
+
+  <script>
+    const defaultProfile = {
+      name: '[Họ và tên học sinh]',
+      classSchool: 'Lớp [11A1] · Trường THPT [Tên trường]',
+
+      bio: 'Mình là học sinh THPT năng động, yêu thích công nghệ và các hoạt động ngoại khóa. Mình luôn cố gắng cân bằng giữa việc học trên lớp và rèn luyện kỹ năng mềm để chuẩn bị cho hành trình đại học sắp tới.',
+      subjects: 'Toán, Tin học, Tiếng Anh',
+      hobbies: 'Đọc sách, Cầu lông, Nghe nhạc',
+      goal: 'Đạt kết quả tốt trong kỳ thi THPT Quốc gia và trúng tuyển ngành Công nghệ thông tin.',
+      email: 'hocsinh@example.com'
+    };
+
+    let profile = { ...defaultProfile };
+    try {
+      const saved = localStorage.getItem('thpt_profile_v1');
+      if (saved) profile = { ...defaultProfile, ...JSON.parse(saved) };
+    } catch (_) {}
+
+    const els = {
+      displayName: document.getElementById('displayName'),
+      displayClassSchool: document.getElementById('displayClassSchool'),
+      displayBio: document.getElementById('displayBio'),
+      displaySubjects: document.getElementById('displaySubjects'),
+      displayHobbies: document.getElementById('displayHobbies'),
+      displayGoal: document.getElementById('displayGoal'),
+      displayEmail: document.getElementById('displayEmail'),
+      modal: document.getElementById('editModal'),
+      form: document.getElementById('profileForm'),
+      toast: document.getElementById('toast')
+    };
+
+    function renderTags(container, csv, colorClass) {
+      container.innerHTML = '';
+      const items = csv.split(',').map((s) => s.trim()).filter(Boolean);
+      if (items.length === 0) {
+        const empty = document.createElement('span');
+        empty.className = 'text-xs text-slate-400';
+        empty.textContent = 'Chưa cập nhật';
+        container.appendChild(empty);
+        return;
+      }
+      items.forEach((item) => {
+        const badge = document.createElement('span');
+        badge.className = `rounded-full px-2.5 py-1 text-xs font-medium ${colorClass}`;
+        badge.textContent = item;
+        container.appendChild(badge);
+      });
+    }
+
+    function renderProfile() {
+      els.displayName.textContent = profile.name;
+      els.displayClassSchool.textContent = profile.classSchool;
+      els.displayBio.textContent = profile.bio;
+      els.displayGoal.textContent = profile.goal;
+      els.displayEmail.textContent = profile.email;
+      renderTags(els.displaySubjects, profile.subjects, 'bg-sky-50 text-sky-700 ring-1 ring-sky-100');
+      renderTags(els.displayHobbies, profile.hobbies, 'bg-amber-50 text-amber-700 ring-1 ring-amber-100');
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      els.toast.textContent = message;
+      els.toast.classList.remove('opacity-0', 'translate-y-4');
+      els.toast.classList.add('opacity-100', 'translate-y-0');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        els.toast.classList.add('opacity-0', 'translate-y-4');
+        els.toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2200);
+    }
+
+    function openModal() {
+      document.getElementById('inputName').value = profile.name;
+      document.getElementById('inputClassSchool').value = profile.classSchool;
+      document.getElementById('inputBio').value = profile.bio;
+      document.getElementById('inputSubjects').value = profile.subjects;
+      document.getElementById('inputHobbies').value = profile.hobbies;
+      document.getElementById('inputGoal').value = profile.goal;
+      document.getElementById('inputEmail').value = profile.email;
+      els.modal.classList.remove('hidden');
+      els.modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      els.modal.classList.add('hidden');
+      els.modal.classList.remove('flex');
+    }
+
+    document.getElementById('openEditBtn').addEventListener('click', openModal);
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('cancelModalBtn').addEventListener('click', closeModal);
+    els.modal.addEventListener('click', (e) => {
+      if (e.target === els.modal) closeModal();
+    });
+
+    els.form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      profile = {
+        name: document.getElementById('inputName').value.trim() || defaultProfile.name,
+        classSchool: document.getElementById('inputClassSchool').value.trim() || defaultProfile.classSchool,
+        bio: document.getElementById('inputBio').value.trim() || defaultProfile.bio,
+        subjects: document.getElementById('inputSubjects').value.trim(),
+        hobbies: document.getElementById('inputHobbies').value.trim(),
+        goal: document.getElementById('inputGoal').value.trim() || defaultProfile.goal,
+        email: document.getElementById('inputEmail').value.trim() || defaultProfile.email
+      };
+      try {
+        localStorage.setItem('thpt_profile_v1', JSON.stringify(profile));
+      } catch (_) {}
+      renderProfile();
+      closeModal();
+      showToast('Đã cập nhật thông tin!');
+    });
+
+    document.getElementById('copyEmailBtn').addEventListener('click', async () => {
+      const email = profile.email;
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          throw new Error('Clipboard API unavailable');
+        }
+      } catch (_) {
+        const tmp = document.createElement('textarea');
+        tmp.value = email;
+        tmp.style.position = 'fixed';
+        tmp.style.opacity = '0';
+        document.body.appendChild(tmp);
+        tmp.select();
+        document.execCommand('copy');
+        document.body.removeChild(tmp);
+      }
+      showToast('Đã sao chép email: ' + email);
+    });
+
+    renderProfile();
+  </script>
+</body>
+</html>
