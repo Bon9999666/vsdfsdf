@@ -136,74 +136,158 @@
                     </div>
                 </div>
 
-                <!-- 
-                <!-- Khung ảnh đại diện nhân vật nam vector SVG bên phải -->
-                <div class="w-full lg:w-2/5 flex justify-center">
-                    <div class="relative w-72 h-72 sm:w-80 sm:h-80 group">
-                        <!-- Khung nền gradient xoay nghiêng -->
-                        <div class="absolute inset-0 rounded-[2.5rem] bg-gradient-to-tr from-blue-500 via-indigo-500 to-orange-400 rotate-6 opacity-80 blur-sm group-hover:rotate-12 transition-transform duration-500"></div>
-                        <div class="absolute inset-0 rounded-[2.5rem] bg-gradient-to-bl from-orange-400 to-blue-500 -rotate-3 opacity-40"></div>
-                        
-                        <!-- Khung Avatar chính vẽ nhân vật nam sinh cấp 3 bằng vector SVG -->
-                        <div class="relative w-full h-full rounded-[2.5rem] overflow-hidden border-4 border-white dark:border-slate-800 shadow-2xl bg-gradient-to-b from-sky-100 via-blue-50 to-orange-100 dark:from-slate-800 dark:via-slate-800 dark:to-slate-900 flex items-end justify-center">
-                            <svg viewBox="0 0 320 320" class="w-full h-full transition-transform duration-500 group-hover:scale-105" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Minh họa nhân vật nam sinh Trần Xuân Đại">
-                                <!-- Họa tiết hình học nền năng động -->
-                                <circle cx="58" cy="68" r="22" fill="#3b82f6" fill-opacity="0.16"/>
-                                <circle cx="264" cy="84" r="28" fill="#f97316" fill-opacity="0.16"/>
-                                <circle cx="250" cy="215" r="14" fill="#6366f1" fill-opacity="0.18"/>
-                                <path d="M25 235 Q160 190 295 235 L295 320 L25 320 Z" fill="#2563eb" fill-opacity="0.12"/>
+              
+               <!-- NỀN SANG TRỌNG HIỆN ĐẠI: XANH NAVY TRẦM PHỐI ÁNH VÀNG HỔ PHÁCH & BOKEH NHẸ -->
+                                <rect width="360" height="360" fill="url(#luxuryBackdrop)"/>
+                                <circle cx="180" cy="145" r="165" fill="url(#amberHalo)"/>
 
-                            
-                                <!-- Thân áo sơ mi trắng đồng phục nam sinh -->
-                                <path d="M68 320 C72 248, 110 226, 160 226 C210 226, 248 248, 252 320 Z" fill="#ffffff"/>
-                                <!-- Đường nếp áo & túi ngực -->
-                                <path d="M160 262 L160 320" stroke="#e2e8f0" stroke-width="2.5"/>
-                                <path d="M192 276 L220 276 L220 304 Q206 310 192 304 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-                                <!-- Huy hiệu nhỏ trên túi áo -->
-                                <circle cx="206" cy="288" r="4.5" fill="#2563eb"/>
+                                <!-- Đường nét kiến trúc mảnh sang trọng -->
+                                <rect x="26" y="26" width="308" height="308" rx="34" fill="none" stroke="#f59e0b" stroke-opacity="0.18" stroke-width="1.2"/>
+                                <line x1="26" y1="95" x2="95" y2="26" stroke="#f59e0b" stroke-opacity="0.22" stroke-width="1.2"/>
+                                <line x1="265" y1="334" x2="334" y2="265" stroke="#3b82f6" stroke-opacity="0.25" stroke-width="1.2"/>
 
-                                <!-- Cổ áo sơ mi nam -->
-                                <polygon points="130,224 160,256 144,268 122,236" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
-                                <polygon points="190,224 160,256 176,268 198,236" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+                                <!-- Hiệu ứng ánh sáng Bokeh vàng ấm nhẹ nhàng -->
+                                <circle cx="62" cy="78" r="14" fill="#fbbf24" fill-opacity="0.12"/>
+                                <circle cx="304" cy="92" r="18" fill="#f59e0b" fill-opacity="0.14"/>
+                                <circle cx="288" cy="185" r="9" fill="#fde68a" fill-opacity="0.18"/>
+                                <circle cx="52" cy="205" r="11" fill="#60a5fa" fill-opacity="0.14"/>
+                                <circle cx="115" cy="54" r="6" fill="#fef08a" fill-opacity="0.25"/>
+                                <circle cx="250" cy="58" r="7" fill="#fbbf24" fill-opacity="0.22"/>
 
-                                <!-- Cà vạt xanh navy kẻ sọc cam trẻ trung -->
-                                <polygon points="152,254 168,254 165,268 155,268" fill="#1d4ed8"/>
-                                <polygon points="155,268 165,268 171,320 149,320" fill="#1e3a8a"/>
-                                <line x1="153" y1="286" x2="167" y2="278" stroke="#f97316" stroke-width="3.5"/>
-                                <line x1="151" y1="304" x2="169" y2="295" stroke="#f97316" stroke-width="3.5"/>
+                                <!-- Tóc gáy tỉa gọn gàng ôm sát -->
+                                <path d="M128 154 L130 192 L230 192 L232 154 Z" fill="#09090b"/>
 
-                                <!-- Cổ nam giới (đường nét thẳng vững chãi) -->
-                                <path d="M142 186 L142 232 L178 232 L178 186 Z" fill="#fed7aa"/>
-                                <path d="M142 195 Q160 206 178 195 L178 186 L142 186 Z" fill="#fdba74" fill-opacity="0.65"/>
+                                <!-- CỔ VỮNG CHÃI -->
+                                <path d="M150 196 L147 262 L213 262 L210 196 Z" fill="url(#neckTone)"/>
+                                <path d="M160 215 L173 252" stroke="#9a5833" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+                                <path d="M200 215 L187 252" stroke="#9a5833" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
 
-                                <!-- Tai hai bên -->
-                                <rect x="103" y="136" width="14" height="28" rx="7" fill="#fed7aa"/>
-                                <rect x="203" y="136" width="14" height="28" rx="7" fill="#fed7aa"/>
+                                <!-- TRANG PHỤC SUIT MAY ĐO LỊCH LÃM -->
+                                <!-- Sơ mi trắng cổ đứng sắc nét bên trong -->
+                                <path d="M120 252 L240 252 L255 360 L105 360 Z" fill="#ffffff"/>
+                                <!-- Bóng cổ áo sơ mi -->
+                                <polygon points="148,244 180,282 212,244 205,240 180,266 155,240" fill="#e2e8f0"/>
 
-                                <!-- Khuôn mặt nam tính (cằm gọn, góc cạnh nhẹ) -->
-                                <path d="M112 112 C112 86, 208 86, 208 112 L206 154 C206 184, 184 202, 160 202 C136 202, 114 184, 114 154 Z" fill="#ffedd5"/>
+                                <!-- Cà vạt lụa xanh than kẻ chéo sang trọng -->
+                                <!-- Nút thắt cà vạt Windsor chuẩn mực -->
+                                <polygon points="171,264 189,264 186,279 174,279" fill="url(#silkTie)" stroke="#334155" stroke-width="1"/>
+                                <!-- Thân cà vạt -->
+                                <polygon points="174,279 186,279 194,356 180,360 166,356" fill="url(#silkTie)"/>
+                                <!-- Sọc kẻ chéo tinh tế màu xanh bạc & ánh vàng trên cà vạt -->
+                                <line x1="173" y1="292" x2="188" y2="303" stroke="#64748b" stroke-width="1.8" opacity="0.75"/>
+                                <line x1="171" y1="308" x2="190" y2="321" stroke="#f59e0b" stroke-width="1.3" opacity="0.65"/>
+                                <line x1="169" y1="325" x2="192" y2="339" stroke="#64748b" stroke-width="1.8" opacity="0.75"/>
+                                <line x1="168" y1="342" x2="193" y2="355" stroke="#f59e0b" stroke-width="1.3" opacity="0.65"/>
 
-                                <!-- Lông mày nam rậm, sắc nét -->
-                                <path d="M126 128 Q138 123 149 127" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                                <path d="M171 127 Q182 123 194 128" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                               
+                                <!-- Hai lá cổ áo sơ mi trắng sắc nét ôm sát cà vạt -->
+                                <polygon points="149,240 173,265 162,286 138,258" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+                                <polygon points="211,240 187,265 198,286 222,258" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
 
-                                <!-- Đôi mắt sáng, tự tin -->
-                                <circle cx="138" cy="141" r="4.5" fill="#0f172a"/>
-                                <circle cx="182" cy="141" r="4.5" fill="#0f172a"/>
-                                <circle cx="139.5" cy="139.2" r="1.5" fill="#ffffff"/>
-                                <circle cx="183.5" cy="139.2" r="1.5" fill="#ffffff"/>
+                                <!-- Bờ vai rộng & Áo Vest (Suit) xanh navy may đo tinh tế -->
+                                <path d="M44 360 C52 276, 94 252, 138 248 L180 356 L222 248 C266 252, 308 276, 316 360 Z" fill="url(#tailoredSuit)"/>
+                                <!-- Đường nhấn cầu vai may đo -->
+                                <path d="M72 280 Q102 263 132 252" fill="none" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.8"/>
+                                <path d="M288 280 Q258 263 228 252" fill="none" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.8"/>
 
-                                <!-- Sống mũi thanh thoát -->
-                                <path d="M160 140 L157 158 L163 160" fill="none" stroke="#d97706" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <!-- Ve áo Suit (Notch Lapel) có đường khâu viền (Pick Stitching) tinh xảo -->
+                                <polygon points="138,248 180,356 150,360 120,296 135,284 124,272" fill="url(#suitLapel)" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.2"/>
+                                <path d="M126 273 L137 284 L122 296 L150 356" fill="none" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3,3"/>
 
-                                <!-- Nụ cười mỉm tự tin -->
-                                <path d="M146 173 Q160 183 175 172" fill="none" stroke="#b45309" stroke-width="3.2" stroke-linecap="round"/>
+                                <polygon points="222,248 180,356 210,360 240,296 225,284 236,272" fill="url(#suitLapel)" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.2"/>
+                                <path d="M234 273 L223 284 L238 296 L210 356" fill="none" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3,3"/>
 
-                                <!-- Tóc nam side part 7 3 bồng bềnh hiện đại -->
-                                <path d="M108 134 C104 92, 132 68, 166 68 C196 68, 218 90, 212 134 C210 116, 202 106, 194 102 C188 112, 178 116, 168 106 C158 118, 144 118, 134 108 C124 116, 114 120, 108 134 Z" fill="#0f172a"/>
-                                <!-- Phần tóc mái vuốt tạo khối bồng bềnh -->
-                                <path d="M126 94 C142 74, 176 72, 194 92 C180 86, 162 88, 148 98 C138 92, 132 92, 126 94 Z" fill="#1e293b"/>
+                                <!-- Ghim cài ve áo ánh vàng kim loại (Lapel Pin) bên ve áo phải -->
+                                <circle cx="229" cy="292" r="5.5" fill="url(#goldPin)"/>
+                                <circle cx="229" cy="292" r="2.2" fill="#0f172a"/>
+                                <line x1="224" y1="297" x2="219" y2="302" stroke="url(#goldPin)" stroke-width="1.6" stroke-linecap="round"/>
+
+                                <!-- Túi ngực áo vest & Khăn túi áo gấp gọn (Pocket Square) -->
+                                <polygon points="244,326 254,314 265,323 274,315 282,326" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8"/>
+                                <polygon points="240,326 286,326 284,333 242,333" fill="#0d1b36" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1"/>
+
+                                <!-- ĐÔI TAI CÂN ĐỐI GỌN GÀNG -->
+                                <path d="M124 144 C113 143, 113 173, 125 179 C127 180, 129 177, 129 173 Z" fill="#e2ab84"/>
+                                <path d="M122 151 C118 154, 118 168, 122 172" fill="none" stroke="#b46e46" stroke-width="1.6" stroke-linecap="round"/>
+
+                                <path d="M236 144 C247 143, 247 173, 235 179 C233 180, 231 177, 231 173 Z" fill="#e2ab84"/>
+                                <path d="M238 151 C242 154, 242 168, 238 172" fill="none" stroke="#b46e46" stroke-width="1.6" stroke-linecap="round"/>
+
+                                <!-- Hai bên mai tỉa gọn gàng ôm sát đầu -->
+                                <path d="M123 118 L129 118 L128 152 L123 146 Z" fill="#18181b"/>
+                                <path d="M237 118 L231 118 L232 152 L237 146 Z" fill="#18181b"/>
+
+                                <!-- KHUÔN MẶT CÂN ĐỐI CHUẨN MỰC: QUAI HÀM GÓC CẠNH KẾT HỢP NÉT THANH TÚ -->
+                                <path d="M125 114 C125 84, 235 84, 235 114 L234 158 C232 176, 222 192, 206 204 C195 212, 188 216, 180 216 C172 216, 165 212, 154 204 C138 192, 128 176, 126 158 Z" fill="url(#gentlemanSkin)"/>
+
+                                <!-- Đổ bóng khối 3D mềm mại tạo đường quai hàm nam tính sắc nét -->
+                                <path d="M127 156 C133 164, 141 172, 145 190 C154 202, 166 212, 178 215 C163 213, 148 202, 137 190 C130 180, 127 168, 127 156 Z" fill="url(#cheekSculpt)"/>
+                                <path d="M233 156 C227 164, 219 172, 215 190 C206 202, 194 212, 182 215 C197 213, 212 202, 223 190 C230 180, 233 168, 233 156 Z" fill="url(#cheekSculpt)"/>
+
+                                <!-- CHÂN MÀY RẬM NAM TÍNH VUỐT GỌN GÀNG -->
+                                <path d="M138 136 Q154 132 170 138" fill="none" stroke="#18181b" stroke-width="5" stroke-linecap="round"/>
+                                <path d="M190 138 Q206 132 222 136" fill="none" stroke="#18181b" stroke-width="5" stroke-linecap="round"/>
+
+                                <!-- ĐÔI MẮT TRẦM ẤM SÂU LẮNG VỚI CON NGƯƠI NHIỀU TẦNG & ĐIỂM SÁNG CATCHLIGHT -->
+                                <!-- Nếp mí tự nhiên -->
+                                <path d="M141 144 Q155 140 168 145" fill="none" stroke="#a8653e" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+                                <path d="M192 145 Q205 140 219 144" fill="none" stroke="#a8653e" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+
+                                <!-- Mắt trái -->
+                                <g>
+                                    <path d="M141 151 Q155 144 169 152 Q155 159 141 151 Z" fill="#ffffff"/>
+                                    <circle cx="155" cy="151.5" r="6.3" fill="url(#warmIris)"/>
+                                    <circle cx="155" cy="151.5" r="3.1" fill="#09090b"/>
+                                    <!-- Đường viền mí trên sắc nét với hàng mi rậm tự nhiên -->
+                                    <path d="M139 151 Q155 143 170 152" fill="none" stroke="#09090b" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M143 156 Q155 159 166 155" fill="none" stroke="#8c5230" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                                    <!-- Điểm sáng catchlight tự nhiên -->
+                                    <circle cx="152.5" cy="149.2" r="1.8" fill="#ffffff"/>
+                                    <circle cx="157.5" cy="153.5" r="0.9" fill="#ffffff" opacity="0.85"/>
+                                </g>
+
+                                <!-- Mắt phải -->
+                                <g>
+                                    <path d="M191 152 Q205 144 219 151 Q205 159 191 152 Z" fill="#ffffff"/>
+                                    <circle cx="205" cy="151.5" r="6.3" fill="url(#warmIris)"/>
+                                    <circle cx="205" cy="151.5" r="3.1" fill="#09090b"/>
+                                    <!-- Đường viền mí trên sắc nét -->
+                                    <path d="M190 152 Q205 143 221 151" fill="none" stroke="#09090b" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M194 155 Q205 159 217 156" fill="none" stroke="#8c5230" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                                    <!-- Điểm sáng catchlight tự nhiên -->
+                                    <circle cx="202.5" cy="149.2" r="1.8" fill="#ffffff"/>
+                                    <circle cx="207.5" cy="153.5" r="0.9" fill="#ffffff" opacity="0.85"/>
+                                </g>
+
+                                <!-- SỐNG MŨI THẲNG CAO CÓ VỆT BẮT SÁNG TINH TẾ -->
+                                <path d="M182 146 L186 171 L180 174" fill="#c9855b" opacity="0.38"/>
+                                <line x1="179.5" y1="146" x2="179.5" y2="170" stroke="#fff3e6" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M173 173 Q180 177.5 187 173" fill="none" stroke="#9a5833" stroke-width="2" stroke-linecap="round"/>
+
+                                <!-- NỤ CƯỜI MỈM ĐIỀM ĐẠM, TỰ TIN VÀ ẤM ÁP CHUẨN QUÝ ÔNG -->
+                                <path d="M165 189 Q180 197 195 189" fill="none" stroke="#9e4738" stroke-width="2.6" stroke-linecap="round"/>
+                                <!-- Khóe miệng mỉm cười nhẹ tự nhiên -->
+                                <path d="M163 188 Q165 190 166 190" fill="none" stroke="#9e4738" stroke-width="1.6" stroke-linecap="round"/>
+                                <path d="M197 188 Q195 190 194 190" fill="none" stroke="#9e4738" stroke-width="1.6" stroke-linecap="round"/>
+                                <!-- Bóng môi dưới tinh tế -->
+                                <path d="M173 196 Q180 198.5 187 196" fill="none" stroke="#b46e46" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+
+                                <!-- KIỂU TÓC SIDE PART 7/3 CHẢI PHỒNG BỒNG BỀNH TỰ NHIÊN & BÓNG MƯỢT SANG TRỌNG -->
+                                <!-- Nền tóc bồng bềnh ôm khối đầu -->
+                                <path d="M121 124 C118 76, 152 54, 198 58 C228 61, 242 86, 239 124 L235 110 C227 94, 214 89, 207 85 C192 72, 158 72, 136 92 C127 100, 123 111, 121 124 Z" fill="url(#silkHair)"/>
+
+                                <!-- Phần mái 7 chải phồng bồng bềnh rủ nhẹ thanh lịch -->
+                                <path d="M208 75 C182 54, 136 64, 121 102 C118 111, 120 123, 125 131 C130 113, 144 102, 160 100 C156 108, 156 115, 161 120 C168 107, 180 101, 193 99 C199 92, 205 84, 208 75 Z" fill="url(#silkHair)"/>
+
+                                <!-- Phần tóc 3 chải gọn sang trọng -->
+                                <path d="M208 75 C227 80, 239 97, 239 123 C234 108, 224 100, 211 98 C210 90, 208 82, 208 75 Z" fill="url(#silkHair)"/>
+
+                                <!-- Các lọn highlight ánh sáng tạo độ bóng mượt sang trọng cho mái tóc -->
+                                <path d="M197 73 C172 64, 144 76, 131 105" fill="none" stroke="#93c5fd" stroke-opacity="0.38" stroke-width="2.4" stroke-linecap="round"/>
+                                <path d="M185 80 C165 75, 147 86, 138 109" fill="none" stroke="#fde68a" stroke-opacity="0.28" stroke-width="1.8" stroke-linecap="round"/>
+                                <path d="M214 82 C225 87, 232 97, 235 111" fill="none" stroke="#93c5fd" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+
+                                <!-- Đường rẽ ngôi lệch 7/3 tinh tế -->
+                                <path d="M209 65 Q207 79 206 93" fill="none" stroke="#fbe0c8" stroke-width="2.2" stroke-linecap="round"/>
                             </svg>
                         </div>
 
